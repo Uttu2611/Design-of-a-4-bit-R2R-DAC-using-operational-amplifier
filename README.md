@@ -20,13 +20,23 @@ A frequently used interface is an inverting summing op‑amp. With proper refere
 
 **𝑉𝑜𝑢𝑡 = −𝑉𝑟𝑒𝑓×(𝐷/2^𝑁)**
 
-**Where:** D is the unsigned integer value of the N‑bit digital input (0..2^N-1)
-           𝑉𝑟𝑒𝑓 is the voltage applied to each 1 bit (commonly Vcc or a stable reference)
+**Where:** 1. D is the unsigned integer value of the N‑bit digital input (0..2^N-1)
+<p>        2. 𝑉𝑟𝑒𝑓 is the voltage applied to each 1 bit (commonly Vcc or a stable reference)</p>
 
 The negative sign comes from the inverting configuration. Use a second inverting stage or a rail‑to‑rail op‑amp in non‑inverting arrangement to obtain a positive output if needed.
 
+# Test Circuit
 
+<img width="916" height="715" alt="R2R_DAC_Test" src="https://github.com/user-attachments/assets/5e3b650b-ad0c-4a39-8912-98b172a0932e" />
 
+# Transient Analysis
+<img width="1698" height="777" alt="Trans_Analysis" src="https://github.com/user-attachments/assets/747260e3-01ab-4a8e-a17a-b7db95abbf9f" />
+
+# DC Response
+<img width="1710" height="781" alt="DC_Response" src="https://github.com/user-attachments/assets/e4c82769-ec39-4991-a0b1-13878d9be917" />
+
+## Conclusion
+The R-2R DAC using an op-amp provides a simple, low-cost, and effective way to convert digital signals into analog voltages. By using only two resistor values (R and 2R), the circuit is easy to design, scale, and implement on both breadboards and PCBs. With proper resistor matching and a suitable op-amp, it offers good linearity and accuracy for low- to medium-resolution applications. This design is ideal for educational purposes, signal generation, and basic embedded system projects requiring analog output.
 
 
 
